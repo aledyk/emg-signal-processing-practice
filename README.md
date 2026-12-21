@@ -21,7 +21,22 @@ and a first gesture classifier. Everything uses **public datasets** only.
 | `scripts/download_data.py` | Downloads both datasets into `data/` (not committed to git). |
 | `figures/` | Plots saved by the notebooks. |
 
-## Quick start
+## Run it in your browser (easiest: Google Colab, nothing to install)
+
+Click a button, sign in with Google, then choose **Runtime > Run all**
+(in Spanish: **Entorno de ejecución > Ejecutar todo**). The first cell copies
+the repository and downloads the data for you.
+
+| Notebook | Open |
+|---|---|
+| 01 · Needle EMG basics | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aledyk/emg-signal-processing-practice/blob/main/notebooks/01_needle_emg_basics.ipynb) |
+| 02 · Surface EMG gestures | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aledyk/emg-signal-processing-practice/blob/main/notebooks/02_surface_emg_gestures.ipynb) |
+
+The buttons work when the repository is public. If Colab warns that the
+notebook was not written by Google, choose **Run anyway**.
+
+## Run it on your own computer
+
 
 ```bash
 # 1. Get the code
